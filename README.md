@@ -37,3 +37,12 @@ npx serve .
 ```
 
 Then visit http://localhost:3000
+
+## Deployment
+
+Deployed on **Vercel** as a static site. Any push to `main` triggers a
+production deploy automatically once the repo is linked.
+
+```bash
+vercel --prod
+```
