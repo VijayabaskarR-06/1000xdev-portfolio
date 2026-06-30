@@ -117,7 +117,8 @@ document.querySelectorAll('.btn-primary,.btn-light').forEach(b=>{
       ctx.fill();
     }
 
-    /* pause the loop when nothing is moving — saves battery / CPU */
+    /* pause the loop when nothing is moving — saves battery / CPU.
+       wake() restarts it instantly on the next pointer move or resize. */
     if(ripples.length===0 && mx===pfx && my===pfy){if(++idle>3){running=false;return;}}
     else idle=0;
     pfx=mx;pfy=my;
