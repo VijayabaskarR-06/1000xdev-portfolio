@@ -23,3 +23,17 @@ an AI-native product studio. Single-page, fully static, zero build step.
 ├── script.js       # all interactions
 └── assets/         # logo, icons, founder photos, partner logos
 ```
+
+## Run locally
+
+No dependencies. Just open `index.html`, or serve it:
+
+```bash
+# python
+python3 -m http.server 3000
+
+# or node
+npx serve .
+```
+
+Then visit http://localhost:3000
