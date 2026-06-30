@@ -4,3 +4,12 @@ The official company profile / landing site for **1000X (ThousandX Ventures LLP)
 an AI-native product studio. Single-page, fully static, zero build step.
 
 > Your Vision. Our Code. Built to Scale.
+
+## Features
+
+- ⚡ 100% static — plain HTML/CSS/JS, no framework, no build
+- 🎞️ Interactive animated background mesh (pointer + drag ripples)
+- ✍️ Self-writing hero headline animation
+- 📱 Fully responsive (mobile → ultrawide)
+- ♿ Respects `prefers-reduced-motion`
+- 🔍 SEO + Open Graph + structured data ready
