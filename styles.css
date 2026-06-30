@@ -248,3 +248,7 @@ footer{border-top:1px solid var(--border);margin-top:90px;padding:34px 0}
 
 ::-webkit-scrollbar{width:9px}::-webkit-scrollbar-track{background:#08090b}::-webkit-scrollbar-thumb{background:#262a20;border-radius:9px}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* keyboard focus — visible accessible ring */
+a:focus-visible,.btn:focus-visible,.dots a:focus-visible{
+  outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
