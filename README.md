@@ -52,3 +52,8 @@ production deploy automatically once the repo is linked.
 ```bash
 vercel --prod
 ```
+
+## Credits
+
+Designed & built by **1000X (ThousandX Ventures LLP)**.
+Reach us at [hello@1000xdev.com](mailto:hello@1000xdev.com) · [www.1000xdev.com](https://www.1000xdev.com)
