@@ -1,5 +1,11 @@
 # 1000X — Company Profile
 
+[![Deployed on Vercel](https://img.shields.io/badge/Vercel-deployed-000?logo=vercel)](https://1000xdev-portfolio.vercel.app/)
+![Static](https://img.shields.io/badge/build-static-b8f33e)
+![License](https://img.shields.io/badge/license-MIT-blue)
+
+**Live:** https://1000xdev-portfolio.vercel.app/
+
 The official company profile / landing site for **1000X (ThousandX Ventures LLP)** —
 an AI-native product studio. Single-page, fully static, zero build step.
 
