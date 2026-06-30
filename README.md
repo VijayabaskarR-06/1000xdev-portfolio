@@ -13,3 +13,13 @@ an AI-native product studio. Single-page, fully static, zero build step.
 - 📱 Fully responsive (mobile → ultrawide)
 - ♿ Respects `prefers-reduced-motion`
 - 🔍 SEO + Open Graph + structured data ready
+
+## Project structure
+
+```
+.
+├── index.html      # markup / page structure
+├── styles.css      # all styling
+├── script.js       # all interactions
+└── assets/         # logo, icons, founder photos, partner logos
+```
